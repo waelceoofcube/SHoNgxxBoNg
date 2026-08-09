@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SXB | شونق إكس بونق - الموقع الرسمي والبث المباشر</title>
+  
+  <!-- SEO & Meta Tags -->
+  <meta name="description" content="الموقع الرسمي لأسطورة صناعة المحتوى والستريمر السعودي SXB (شونق إكس بونق) - عضو كلان باور. شاهد البث المباشر على كيك، وتابع جميع قنوات اليوتيوب والحسابات الرسمية.">
+  <meta name="keywords" content="SXB, شونق, شونق اكس بونق, ShongxXb, SHoNgxxBoNg, كيك, يوتيوب, باور, POWR, قراند, رول بلاي, ستريمر سعودي">
+  <meta name="author" content="SXB">
+  <meta name="theme-color" content="#07060a">
+
+  <!-- Open Graph / Social Cards -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SXB | شونق إكس بونق - الموقع الرسمي">
+  <meta property="og:description" content="البوابة الرسمية لبثوث وقنوات وحسابات صانع المحتوى السعودي شونق إكس بونق (SXB).">
+  <meta property="og:image" content="./assets/images/sxb-logo.jpg">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="./assets/images/sxb-logo.jpg">
+
+  <!-- Google Fonts & Font Awesome Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <!-- 3D Interactive WebGL Background Canvas -->
+  <div id="three-canvas-container"></div>
+
+  <!-- Ambient FX: Embers, Grain & Cyber Grid -->
+  <div class="embers" id="embers"></div>
+  <div class="grain"></div>
+  <div class="ambient-grid"></div>
+
+  <!-- Top Navigation Header -->
+  <header class="nav-header" id="main-nav">
+    <a href="#hero" class="nav-brand" id="brand-link">
+      <img src="./assets/images/sxb-logo.jpg" alt="SXB Logo" class="nav-brand-logo">
+      <div class="nav-brand-info">
+        <div class="nav-brand-name"><span>SXB</span></div>
+        <span class="nav-brand-tag">POWR ESPORTS | ستريمر</span>
+      </div>
+    </a>
+
+    <ul class="nav-links" id="nav-links-menu">
+      <li><a href="#hero" class="active">الرئيسية</a></li>
+      <li><a href="#channels">القنوات</a></li>
+      <li><a href="#socials">الحسابات</a></li>
+      <li><a href="#showcase">البث والمقاطع</a></li>
+    </ul>
+
+    <div class="nav-controls">
+      <!-- Sound FX Toggle Button -->
+      <button class="btn-icon-toggle" id="toggle-sound-btn" title="تبديل المؤثرات الصوتية">
+        <i class="fas fa-volume-up"></i>
+      </button>
+
+      <!-- Kick Direct Live CTA -->
+      <a href="https://kick.com/sxb" target="_blank" rel="noopener noreferrer" class="nav-kick-btn" id="nav-kick-cta">
+        <span class="nav-kick-dot"></span>
+        <span>بث كيك المباشر</span>
+      </a>
+
+      <!-- Mobile Hamburger Button -->
+      <button class="mobile-menu-btn" id="mobile-menu-trigger" aria-label="القائمة">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero" id="hero">
+      <div class="glow-orb"></div>
+      <div class="glow-orb-secondary"></div>
+
+      <!-- 3D Hologram Logo Wrap -->
+      <div class="logo-wrap" id="hero-logo-box">
+        <div class="logo-ring-outer"></div>
+        <div class="logo-ring-inner"></div>
+        <div class="logo-crown-badge" title="أسطورة اليوتيوب"><i class="fas fa-crown"></i></div>
+        <div class="logo-img-container">
+          <img src="./assets/images/sxb-logo.jpg" alt="شعار شونق إكس بونق SXB">
+        </div>
+      </div>
+
+      <!-- Eyebrow Badge -->
+      <div class="eyebrow">
+        <i class="fas fa-bolt"></i>
+        <span>الستريمر وصانع المحتوى السعودي | عضو كلان باور</span>
+      </div>
+
+      <!-- Main Headline -->
+      <h1><span>SXB</span></h1>
+      <h2 class="hero-subtitle">شونق إكس بونق • SHoNgxxBoNg</h2>
+
+      <!-- Tagline -->
+      <p class="hero-tagline">
+        أقوى التحديات الأسطورية، مغامرات قراند الحياة الواقعية، وبثوث الألعاب الحصرية اليومية مع صانع المحتوى الأول في الوطن العربي.
+      </p>
+
+      <!-- Live Kick Status Pill -->
+      <a href="https://kick.com/sxb" target="_blank" rel="noopener noreferrer" class="live-badge" id="live-status-badge">
+        <span class="live-dot"></span>
+        <span>البث المباشر متاح على منصة Kick • انضم الآن</span>
+        <i class="fas fa-external-link-alt" style="font-size: 0.75rem; margin-right: 4px;"></i>
+      </a>
+
+      <!-- Primary Action Buttons -->
+      <div class="hero-actions">
+        <a href="https://kick.com/sxb" target="_blank" rel="noopener noreferrer" class="btn btn-kick" id="hero-cta-kick">
+          <i class="fas fa-play"></i>
+          <span>شاهد البث على Kick</span>
+        </a>
+        <a href="https://www.youtube.com/@SHoNgxxBoNg" target="_blank" rel="noopener noreferrer" class="btn btn-youtube" id="hero-cta-yt1">
+          <i class="fab fa-youtube"></i>
+          <span>القناة الأساسية</span>
+        </a>
+        <a href="https://www.youtube.com/@sxb3654" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" id="hero-cta-yt2">
+          <i class="fas fa-tv"></i>
+          <span>قناة SXB الثانية</span>
+        </a>
+      </div>
+
+      <!-- Quick Socials Preview Strip -->
+      <div class="hero-quick-socials">
+        <a href="https://kick.com/sxb" target="_blank" rel="noopener noreferrer" class="hero-quick-link kick" title="Kick"><i class="fas fa-play"></i></a>
+        <a href="https://www.youtube.com/@SHoNgxxBoNg" target="_blank" rel="noopener noreferrer" class="hero-quick-link yt" title="YouTube"><i class="fab fa-youtube"></i></a>
+        <a href="https://www.youtube.com/@sxb3654" target="_blank" rel="noopener noreferrer" class="hero-quick-link yt" title="قناة SXB الثانية"><i class="fas fa-film"></i></a>
+        <a href="https://x.com/shongxbongyt" target="_blank" rel="noopener noreferrer" class="hero-quick-link x" title="Twitter / X"><i class="fab fa-x-twitter"></i></a>
+        <a href="https://www.snapchat.com/add/a7med.mq" target="_blank" rel="noopener noreferrer" class="hero-quick-link snap" title="Snapchat"><i class="fab fa-snapchat-ghost"></i></a>
+        <a href="https://www.instagram.com/shongxbong/" target="_blank" rel="noopener noreferrer" class="hero-quick-link insta" title="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.tiktok.com/@shongxxbong" target="_blank" rel="noopener noreferrer" class="hero-quick-link tiktok" title="TikTok"><i class="fab fa-tiktok"></i></a>
+      </div>
+
+      <!-- Scroll Cue Indicator -->
+      <div class="scroll-cue">
+        <span>استكشف المزيد</span>
+      </div>
+    </section>
+
+
+
+    <!-- ==================== CHANNELS & PLATFORMS SECTION ==================== -->
+    <section class="channels-section" id="channels">
+      <div class="section-kicker"><i class="fas fa-broadcast-tower"></i> القنوات والمنصات الرئيسية</div>
+      <h2 class="section-title">قنوات <span>اليوتيوب والبث المباشر</span></h2>
+      <p class="section-desc">تابع كل جديد ومميز عبر قنوات شونق الرسمية على يوتيوب ومنصة كيك:</p>
+
+      <div class="channels-grid">
+        <!-- Channel 1: Main YouTube -->
+        <article class="channel-card youtube-main">
+          <div>
+            <div class="channel-top">
+              <div class="channel-icon-wrap"><i class="fab fa-youtube"></i></div>
+              <span class="channel-badge">القناة الأساسية</span>
+            </div>
+            <div class="channel-info">
+              <h3>SHoNgxxBoNg</h3>
+              <div class="channel-handle">@SHoNgxxBoNg</div>
+              <p>القناة الرئيسية الكبرى للتحديات، الفلوجات، المسابقات الأسطورية، وتجارب الألعاب المنوعة والتريند.</p>
+            </div>
+          </div>
+          <div>
+            <div class="channel-stats">
+              <div class="ch-stat"><b>فلوجات</b><span>وتحديات</span></div>
+              <div class="ch-stat"><b>ألعاب</b><span>منوعة</span></div>
+              <div class="ch-stat"><b>مسابقات</b><span>أسبوعية</span></div>
+            </div>
+            <a href="https://www.youtube.com/@SHoNgxxBoNg" target="_blank" rel="noopener noreferrer" class="channel-btn">
+              <span>زيارة القناة والاشتراك</span>
+              <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </article>
+
+        <!-- Channel 2: Second Channel (SXB) -->
+        <article class="channel-card youtube-second">
+          <div>
+            <div class="channel-top">
+              <div class="channel-icon-wrap"><i class="fas fa-film"></i></div>
+              <span class="channel-badge">قناة البثوث والمقاطع</span>
+            </div>
+            <div class="channel-info">
+              <h3>SXB</h3>
+              <div class="channel-handle">@sxb3654</div>
+              <p>القناة الثانية المخصصة لأبرز لقطات البثوث، المقاطع القصيرة، مغامرات ألعاب الرول بلاي، واللحظات الكوميدية.</p>
+            </div>
+          </div>
+          <div>
+            <div class="channel-stats">
+              <div class="ch-stat"><b>شورتس</b><span>ولقطات</span></div>
+              <div class="ch-stat"><b>رول بلاي</b><span>GTA RP</span></div>
+              <div class="ch-stat"><b>يومي</b><span>نشر المقاطع</span></div>
+            </div>
+            <a href="https://www.youtube.com/@sxb3654" target="_blank" rel="noopener noreferrer" class="channel-btn">
+              <span>زيارة قناة SXB</span>
+              <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </article>
+
+        <!-- Channel 3: Kick Live -->
+        <article class="channel-card kick-live">
+          <div>
+            <div class="channel-top">
+              <div class="channel-icon-wrap"><i class="fas fa-play"></i></div>
+              <span class="channel-badge" style="color: var(--sxb-kick); border-color: rgba(83, 252, 24, 0.4);">البثوث اليومية</span>
+            </div>
+            <div class="channel-info">
+              <h3>منصة Kick (SXB)</h3>
+              <div class="channel-handle">kick.com/sxb</div>
+              <p>المقر الرسمي للبثوث المباشرة اليومية، سيرفرات قراند الحصرية، والتواصل المباشر مع الشات والمتابعين.</p>
+            </div>
+          </div>
+          <div>
+            <div class="channel-stats">
+              <div class="ch-stat"><b>بثوث</b><span>مباشرة</span></div>
+              <div class="ch-stat"><b>HD</b><span>فائق الجودة</span></div>
+              <div class="ch-stat"><b>تفاعل</b><span>مع الشات</span></div>
+            </div>
+            <a href="https://kick.com/sxb" target="_blank" rel="noopener noreferrer" class="channel-btn">
+              <span>مشاهدة البث المباشر</span>
+              <i class="fas fa-arrow-left"></i>
+            </a>
+          </div>
+        </article>
+
+        <!-- Channel 4: POWR Store -->
+        <article class="channel-card powr-clan">
+          <div>
+            <div class="channel-top">
+              <div class="channel-icon-wrap"><i class="fas fa-shopping-bag"></i></div>
+              <span class="channel-badge" style="color: #ffd700; border-color: rgba(255, 215, 0, 0.4);">المتجر الرسمي</span>
+            </div>
+            <div class="channel-info">
+              <h3>متجر شونق و POWR</h3>
+              <div class="channel-handle">powrstore.com/SXB</div>
+              <p>التشكيلة الحصرية لملابس وإكسسوارات شونق إكس بونق ومنتجات كلان باور الرسمية المعتمدة.</p>
+            </div>
+          </div>
+          <div>
+            <div class="channel-stats">
+              <div class="ch-stat"><b>SXB</b><span>كود الخصم</span></div>
+              <div class="ch-stat"><b>100%</b><span>منتجات أصلية</span></div>
+              <div class="ch-stat"><b>شحن</b><span>لكل الدول</span></div>
+            </div>
+            <a href="https://powrstore.com/SXB" target="_blank" rel="noopener noreferrer" class="channel-btn">
+              <span>تسوق من المتجر الرسمي</span>
+              <i class="fas fa-shopping-cart"></i>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== ALL OFFICIAL SOCIALS GRID ==================== -->
+    <section class="socials-section" id="socials">
+      <div class="section-kicker"><i class="fas fa-share-alt"></i> شبكة التواصل الاجتماعي</div>
+      <h2 class="section-title">حسابات <span>شونق إكس بونق</span> الرسمية</h2>
+      <p class="section-desc">جميع حسابات شونق الموثقة في مكان واحد، يمكنك زيارة أي حساب أو نسخ رابطه بنقرة واحدة:</p>
+
+      <div class="social-grid">
+        <!-- 1. Kick -->
+        <div class="social-card kick">
+          <div class="social-main-info">
+            <div class="social-icon"><i class="fas fa-play"></i></div>
+            <div class="social-name-wrap">
+              <h4>منصة كيك <i class="fas fa-check-circle social-verified"></i></h4>
+              <div class="social-username">kick.com/sxb</div>
+            </div>
+          </div>
+          <div class="social-actions">
+            <button class="social-action-btn" data-copy="https://kick.com/sxb" data-label="حساب كيك" title="نسخ الرابط"><i class="far fa-copy"></i></button>
+            <a href="https://kick.com/sxb" target="_blank" rel="noopener noreferrer" class="social-action-btn" title="فتح الحساب"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+
+        <!-- 2. YouTube Main -->
+        <div class="social-card yt-main">
+          <div class="social-main-info">
+            <div class="social-icon"><i class="fab fa-youtube"></i></div>
+            <div class="social-name-wrap">
+              <h4>يوتيوب الأساسية <i class="fas fa-check-circle social-verified"></i></h4>
+              <div class="social-username">@SHoNgxxBoNg</div>
+            </div>
+          </div>
+          <div class="social-actions">
+            <button class="social-action-btn" data-copy="https://www.youtube.com/@SHoNgxxBoNg" data-label="قناة يوتيوب الأساسية" title="نسخ الرابط"><i class="far fa-copy"></i></button>
+            <a href="https://www.youtube.com/@SHoNgxxBoNg" target="_blank" rel="noopener noreferrer" class="social-action-btn" title="فتح القناة"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+
+        <!-- 3. YouTube Second Channel (SXB) -->
+        <div class="social-card yt-second">
+          <div class="social-main-info">
+            <div class="social-icon"><i class="fas fa-video"></i></div>
+            <div class="social-name-wrap">
+              <h4>يوتيوب - قناة SXB <i class="fas fa-check-circle social-verified"></i></h4>
+              <div class="social-username">@sxb3654</div>
+            </div>
+          </div>
+          <div class="social-actions">
+            <button class="social-action-btn" data-copy="https://www.youtube.com/@sxb3654" data-label="قناة SXB الثانية" title="نسخ الرابط"><i class="far fa-copy"></i></button>
+            <a href="https://www.youtube.com/@sxb3654" target="_blank" rel="noopener noreferrer" class="social-action-btn" title="فتح القناة"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+
+        <!-- 4. Twitter / X -->
+        <div class="social-card twitter">
+          <div class="social-main-info">
+            <div class="social-icon"><i class="fab fa-x-twitter"></i></div>
+            <div class="social-name-wrap">
+              <h4>تويتر / إكس <i class="fas fa-check-circle social-verified"></i></h4>
+              <div class="social-username">@shongxbongyt</div>
+            </div>
+          </div>
+          <div class="social-actions">
+            <button class="social-action-btn" data-copy="https://x.com/shongxbongyt" data-label="حساب تويتر" title="نسخ الرابط"><i class="far fa-copy"></i></button>
+            <a href="https://x.com/shongxbongyt" target="_blank" rel="noopener noreferrer" class="social-action-btn" title="فتح الحساب"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+
+        <!-- 5. Snapchat -->
+        <div class="social-card snapchat">
+          <div class="social-main-info">
+            <div class="social-icon"><i class="fab fa-snapchat-ghost"></i></div>
+            <div class="social-name-wrap">
+              <h4>سناب شات <i class="fas fa-check-circle social-verified"></i></h4>
+              <div class="social-username">@a7med.mq</div>
+            </div>
+          </div>
+          <div class="social-actions">
+            <button class="social-action-btn" data-copy="https://www.snapchat.com/add/a7med.mq" data-label="حساب سناب شات" title="نسخ الرابط"><i class="far fa-copy"></i></button>
+            <a href="https://www.snapchat.com/add/a7med.mq" target="_blank" rel="noopener noreferrer" class="social-action-btn" title="فتح الحساب"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+
+        <!-- 6. Instagram -->
+        <div class="social-card instagram">
+          <div class="social-main-info">
+            <div class="social-icon"><i class="fab fa-instagram"></i></div>
+            <div class="social-name-wrap">
+              <h4>إنستغرام <i class="fas fa-check-circle social-verified"></i></h4>
+              <div class="social-username">@shongxbong</div>
+            </div>
+          </div>
+          <div class="social-actions">
+            <button class="social-action-btn" data-copy="https://www.instagram.com/shongxbong/" data-label="حساب إنستغرام" title="نسخ الرابط"><i class="far fa-copy"></i></button>
+            <a href="https://www.instagram.com/shongxbong/" target="_blank" rel="noopener noreferrer" class="social-action-btn" title="فتح الحساب"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+
+        <!-- 7. TikTok -->
+        <div class="social-card tiktok">
+          <div class="social-main-info">
+            <div class="social-icon"><i class="fab fa-tiktok"></i></div>
+            <div class="social-name-wrap">
+              <h4>تيك توك <i class="fas fa-check-circle social-verified"></i></h4>
+              <div class="social-username">@shongxxbong</div>
+            </div>
+          </div>
+          <div class="social-actions">
+            <button class="social-action-btn" data-copy="https://www.tiktok.com/@shongxxbong" data-label="حساب تيك توك" title="نسخ الرابط"><i class="far fa-copy"></i></button>
+            <a href="https://www.tiktok.com/@shongxxbong" target="_blank" rel="noopener noreferrer" class="social-action-btn" title="فتح الحساب"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+
+        <!-- 8. POWR Store -->
+        <div class="social-card store">
+          <div class="social-main-info">
+            <div class="social-icon"><i class="fas fa-shopping-bag"></i></div>
+            <div class="social-name-wrap">
+              <h4>متجر شونق الرسمي <i class="fas fa-check-circle social-verified"></i></h4>
+              <div class="social-username">powrstore.com/SXB</div>
+            </div>
+          </div>
+          <div class="social-actions">
+            <button class="social-action-btn" data-copy="https://powrstore.com/SXB" data-label="المتجر الرسمي" title="نسخ الرابط"><i class="far fa-copy"></i></button>
+            <a href="https://powrstore.com/SXB" target="_blank" rel="noopener noreferrer" class="social-action-btn" title="فتح المتجر"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== MEDIA SHOWCASE PLAYER ==================== -->
+    <section class="showcase-section" id="showcase">
+      <div class="section-kicker"><i class="fas fa-play-circle"></i> البث والمقاطع</div>
+      <h2 class="section-title">مشغل <span>البث والمقاطع المباشرة</span></h2>
+      <p class="section-desc">شاهد واستمتع بأحدث المقاطع والبث المباشر فوراً من داخل الموقع:</p>
+
+      <div class="showcase-container">
+        <div class="showcase-tabs">
+          <button class="showcase-tab active" data-tab="kick-stream">
+            <i class="fas fa-play" style="color: var(--sxb-kick);"></i>
+            <span>بث كيك المباشر</span>
+          </button>
+          <button class="showcase-tab" data-tab="yt-main">
+            <i class="fab fa-youtube" style="color: var(--sxb-yt);"></i>
+            <span>أحدث مقاطع القناة الأساسية</span>
+          </button>
+          <button class="showcase-tab" data-tab="yt-second">
+            <i class="fas fa-video" style="color: #ff3366;"></i>
+            <span>مقاطع قناة SXB الثانية</span>
+          </button>
+        </div>
+
+        <div class="player-embed-wrap">
+          <iframe 
+            id="showcase-iframe"
+            src="https://player.kick.com/sxb?autoplay=false&muted=true" 
+            allowfullscreen="true"
+            loading="lazy"
+            title="مشغل بث شونق إكس بونق">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Interactive 3D Canvas Theme Toolbar -->
+  <div class="canvas-controls-bar" id="canvas-toolbar">
+    <span class="canvas-ctrl-label"><i class="fas fa-cube"></i> ثيم 3D:</span>
+    <button class="canvas-ctrl-btn" data-theme-key="purple" title="أرجواني SXB" style="color: #b829ff;"><i class="fas fa-circle"></i></button>
+    <button class="canvas-ctrl-btn" data-theme-key="cyan" title="نيون سيان" style="color: #00e5ff;"><i class="fas fa-circle"></i></button>
+    <button class="canvas-ctrl-btn" data-theme-key="crimson" title="أحمر ناري" style="color: #ff2a5f;"><i class="fas fa-circle"></i></button>
+    <button class="canvas-ctrl-btn" data-theme-key="gold" title="ذهبي أسطوري" style="color: #ffb703;"><i class="fas fa-circle"></i></button>
+    <button class="canvas-ctrl-btn" id="toggle-wireframe-btn" title="تبديل الشبك ثلاثي الأبعاد"><i class="fas fa-border-all"></i></button>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-brand">
+      <img src="./assets/images/sxb-logo.jpg" alt="SXB" style="width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--sxb-neon);">
+      <div><span>SXB</span></div>
+    </div>
+    <div class="footer-links">
+      <a href="#hero">الرئيسية</a>
+      <a href="#channels">القنوات</a>
+      <a href="#socials">الحسابات</a>
+      <a href="https://kick.com/sxb" target="_blank" rel="noopener noreferrer">منصة Kick</a>
+      <a href="https://powrstore.com/SXB" target="_blank" rel="noopener noreferrer">متجر POWR</a>
+    </div>
+    <p class="footer-credit">
+      جميع الحقوق محفوظة &copy; 2026 • صُمم بكل حب وتقدير لإمبراطورية <span>SXB</span> وجمهور شونق إكس بونق الأوفياء 👑
+    </p>
+  </footer>
+
+  <!-- Three.js CDN Library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <!-- 3D Scene Engine -->
+  <script src="./js/three-sxb.js"></script>
+  <!-- Main Application Logic -->
+  <script src="./js/app.js"></script>
+</body>
+</html>
